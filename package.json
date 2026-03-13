@@ -1,0 +1,12 @@
+{
+	"name": "lxz-juejin-scripts",
+	"version": "1.0.0",
+	"description": "Lxinz 掘金自动签到/抽奖助手(篡改猴)",
+	"main": "sign-scripts.js",
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"keywords": [],
+	"author": "Lxinz",
+	"license": "ISC"
+}
